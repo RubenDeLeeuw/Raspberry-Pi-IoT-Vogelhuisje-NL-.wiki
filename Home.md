@@ -12,13 +12,22 @@ In dit project gaan we een IoT vogelhuisje maken met behulp van de Raspberry Pi.
 
 ### Opbouw
 
-*
-*
-*
+* Raspberry Pi NoIR Camera V2
+* PIR motion sensor HC-SR501
+* Voeding
+* Volledig schema
 
 ## Installatie
 
-### Het programma
+### Python Programma
+
+### File sharing
+
+### Wifi netwerk
+
+### Script
+
+
 
 
 
