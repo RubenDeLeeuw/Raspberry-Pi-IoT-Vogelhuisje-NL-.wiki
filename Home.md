@@ -19,7 +19,9 @@ In dit project gaan we een IoT vogelhuisje maken met behulp van de Raspberry Pi.
 
 ## Installatie
 
-### Python Programma
+### Python programma
+
+Dit is het python programma dat ervoor gaat zorgen dat de camera begint met filmen als de pir sensor een motion detecteert. Deze opnames zullen maximaal 5 minuten duren en achteraf op de owncloud opgeslagen worden.
 
 ### File sharing
 
