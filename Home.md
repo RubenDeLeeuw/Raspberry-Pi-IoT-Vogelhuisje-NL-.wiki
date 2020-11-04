@@ -25,11 +25,15 @@ Dit is het python programma dat ervoor gaat zorgen dat de camera begint met film
 
 ### File sharing
 
+Voor file sharing gaan we gebruik maken van owncloud. Dit zorgt ervoor dat we vanop afstand de video's kunnen bekijken als we verbinden met onze raspberry pi zodat we niet het vogelhuisje telkens moeten opendoen.
+
 ### Wifi netwerk
+
+Omdat we geen internet verbinding hebben bij ons nestkastje gaan we de raspberry pi omvormen tot gateway zodat we toch nog met onze raspberry pi kunnen verbinden om de videos te bekijken.
 
 ### Script
 
-
+Je kan dit project maken door de tutorial stap voor stap te volgen. Maar je kan ook gebruik maken van een beshscript waardoor alles al meteen geinstalleerd word en geconfigureerd wordt.
 
 
 
