@@ -1,10 +1,10 @@
 * Home
 * Onderdelen
- * Raspberry Pi 4
- * Raspberry Pi NoIR Camera V2
- * PIR motion sensor HC-SR501
- * 2x PiJuice Hat 12.000 mAh batterij
- * 2x PiJuice Solar Panel 40 Watt
+  * Raspberry Pi 4
+  * Raspberry Pi NoIR Camera V2
+  * PIR motion sensor HC-SR501
+  * 2x PiJuice Hat 12.000 mAh batterij
+  * 2x PiJuice Solar Panel 40 Watt
 * Opbouw
   * Raspberrt Pi NoIR Camera V2
   * PIR motion sensor HC-SR501
