@@ -19,4 +19,8 @@ De Pi NoIR geeft je alles wat de normale cameramodule biedt. De v2 Pi NoIR camer
 
 ###  PiJuice Hat 12.000 mAh batterij
 
+![](https://www.kiwi-electronics.nl/image/cache/cache/4001-5000/4242/main/56c2-KW-2455-1-0-2-1000x667.jpg)
+
 ###  PiJuice Solar Panel 40 Watt
+
+![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
