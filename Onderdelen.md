@@ -11,6 +11,8 @@ De Raspberry Pi is een singleboardcomputer. Hij maakt gebruik van een Broadcom B
 
 De Pi NoIR geeft je alles wat de normale cameramodule biedt. De v2 Pi NoIR camera heeft een Sony IMX219 8 megapixel sensor.
 
+![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/34/E7/9CF835C4EC563534622B4D96AE7C6022.png)
+
 ###  PIR motion sensor HC-SR501
 
 ###  PiJuice Hat 12.000 mAh batterij
