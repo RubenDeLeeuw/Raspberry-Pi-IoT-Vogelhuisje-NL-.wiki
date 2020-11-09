@@ -15,6 +15,8 @@ De Pi NoIR geeft je alles wat de normale cameramodule biedt. De v2 Pi NoIR camer
 
 ###  PIR motion sensor HC-SR501
 
+![](https://www.elektor.nl/media/catalog/product/cache/1404d1bfd8e1ad71cc6f16950ff5c805/a/x/axirissensorc-web.jpg)
+
 ###  PiJuice Hat 12.000 mAh batterij
 
 ###  PiJuice Solar Panel 40 Watt
