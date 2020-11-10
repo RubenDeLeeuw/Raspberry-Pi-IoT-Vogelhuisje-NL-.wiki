@@ -28,7 +28,7 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ** surf nu naar je Raspberry Pi's IP adres ( dit kan je vinden met het commando `ipconfig eth0` ) in de zoekbalk van je internetbrowser en je zult dit als resultaat krijgen : 
 
-![1NOHl](https://user-images.githubusercontent.com/61274077/98696384-03b05b80-2374-11eb-8c37-6d979e832950.jpg)
+![Screen-Shot-2016-09-02-at-23 48 23](https://user-images.githubusercontent.com/61274077/98696440-188cef00-2374-11eb-8b7b-2624df4f92ee.png)
 
 
 ### Wifi netwerk
