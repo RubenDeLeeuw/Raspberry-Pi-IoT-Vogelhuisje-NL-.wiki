@@ -24,10 +24,12 @@ De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging
 
 ###  PiJuice Hat 12.000 mAh batterij
 
-12.000 mAh Lithium Ion batterij die gebruikt kan worden met de PiJuice HAT module. De PiJuice HAT komt met een 1820mAh als standaard, dus met deze 12.000mAh krijg je een megaboost! Perfect voor projecten met afstand waar je zeker wilt zijn dat de PiJuice aan blijft.
+12.000 mAh Lithium Ion batterij die gebruikt kan worden met de PiJuice HAT module. Perfect voor projecten met afstand waar je zeker wilt zijn dat de Raspberry pi aan blijft.
 
 ![](https://www.kiwi-electronics.nl/image/cache/cache/4001-5000/4242/main/56c2-KW-2455-1-0-2-1000x667.jpg)
 
 ###  PiJuice Solar Panel 40 Watt
+
+Het PiJuice 40 Watt zonnepaneel is de ideale manier om je PiJuice HAT en Raspberry Pi op te laden met zonneenergie. Met de gecombineerde technologie van zonnepanelen en PiAnywhere kan je je Pi echt overal mee naartoe nemen en is dus ideaal voor dit project.
 
 ![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
