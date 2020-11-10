@@ -9,9 +9,9 @@ De Raspberry Pi is een singleboardcomputer. Hij maakt gebruik van een Broadcom B
 
 ###  Raspberry Pi NoiR Camera V2
 
-Het Raspberry Pi NoIR Camera Board V2 heeft een hoge kwaliteit 8 megapixel Sony IMX219 beeldsensor met een fixed focus lens welke is aangepast voor dit add-on board voor de Raspberry Pi. Deze Camera zal video's van de vogels in het vogelhuisje maken.
+Het Raspberry Pi NoIR Camera Board V2 heeft een hoge kwaliteit 8 megapixel Sony IMX219 beeldsensor met een fixed focus lens welke is aangepast voor dit add-on board voor de Raspberry Pi.Hij kan foto's maken met een resolutie van 3280 x 2464 en ondersteunt 1080p30, 720p60 en 640x480p90 video. Deze Camera zal video's van de vogels in het vogelhuisje maken.
 
-Hij kan foto's maken met een resolutie van 3280 x 2464 en ondersteunt 1080p30, 720p60 en 640x480p90 video.
+
 
 ![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/34/E7/9CF835C4EC563534622B4D96AE7C6022.png)
 
