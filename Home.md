@@ -32,7 +32,7 @@ Omdat we geen internet verbinding hebben bij ons nestkastje gaan we de raspberry
 
 ### Script
 
-Je kan dit project maken door de tutorial stap voor stap te volgen. Maar je kan ook gebruik maken van een beshscript waardoor alles al meteen geinstalleerd word en geconfigureerd wordt.
+Je kan dit project zelf maken door de tutorial stap voor stap te volgen. Maar je kan ook gebruik maken van een bashscript waardoor alles al meteen geinstalleerd word.
 
 
 
