@@ -16,7 +16,19 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `sudo apt-get upgrade`
 
-**Vervolgens gaan we apache2 downloaden en enkele php bestanden door de volgende commando's :
+** Vervolgens gaan we apache2 downloaden en enkele php bestanden door de volgende commando's in te voeren :
+
+`sudo apt-get install apache2`
+
+`sudo apt-get install php7.3`
+
+`sudo apt-get install php7.3-fpm php7.3-gd php7.3-curl php7.3-mysql mysql-server -y`
+
+`sudo service apache2 restart`
+
+** surf nu naar je Raspberry Pi's IP adres ( dit kan je vinden met het commando `ipconfig eth0` ) in de zoekbalk van je internetbrowser en je zult dit als resultaat krijgen : 
+
+![1NOHl](https://user-images.githubusercontent.com/61274077/98696384-03b05b80-2374-11eb-8c37-6d979e832950.jpg)
 
 
 ### Wifi netwerk
