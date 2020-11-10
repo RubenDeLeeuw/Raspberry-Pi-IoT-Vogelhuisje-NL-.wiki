@@ -15,18 +15,20 @@ Het Raspberry Pi NoIR Camera Board V2 heeft een hoge kwaliteit 8 megapixel Sony 
 
 ![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/34/E7/9CF835C4EC563534622B4D96AE7C6022.png)
 
-###  PIR motion sensor HC-SR501
+### [c](https://www.hobbyelectronica.nl/product/hc-sr501-pir-bewegingssensor-infrarood/)
 
 
 De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging word gedetecteerd geeft deze een 3.3V signaal op de output pin, de tijd is instelbaar via de potentiometer VR1. De detectieafstand is instelbaar van 3-7 meter via potentiometer VR2. Deze sensor zal de detecteren wanneer er een vogel in het vogelhuis bevind zodat de camera kan beginnen met filmen.
 
 ![](https://www.elektor.nl/media/catalog/product/cache/1404d1bfd8e1ad71cc6f16950ff5c805/a/x/axirissensorc-web.jpg)
 
-###  PiJuice Hat 12.000 mAh batterij
+###  [Meer informatie over de prijs en specificaties van de PiJuice Hat 12.000 mAh batterij](https://www.kiwi-electronics.nl/kw-2455)
 
 12.000 mAh Lithium Ion batterij die gebruikt kan worden met de PiJuice HAT module. Perfect voor projecten met afstand waar je zeker wilt zijn dat de Raspberry pi aan blijft.
 
 ![](https://www.kiwi-electronics.nl/image/cache/cache/4001-5000/4242/main/56c2-KW-2455-1-0-2-1000x667.jpg)
+
+
 
 ###  PiJuice Solar Panel 40 Watt
 
@@ -34,4 +36,4 @@ Het PiJuice 40 Watt zonnepaneel is de ideale manier om je PiJuice HAT en Raspber
 
 ![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
 
-[Meer informatie over de prijs en specificaties](https://www.kiwi-electronics.nl/KW-2451)
+[Meer informatie over de prijs en specificaties van de PiJuice Solar Panel 40 Watt ](https://www.kiwi-electronics.nl/KW-2451)
