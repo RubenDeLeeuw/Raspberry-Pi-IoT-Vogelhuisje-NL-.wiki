@@ -6,6 +6,6 @@ Op deze pagina vind je hoe je alle onderdelen moet aansluiten aan de Raspberry P
 
 ### PIR motion sensor HC-SR501 aansluiten
 
-
+![](https://github.com/PepsideMax/vogelkast/raw/main/pir_wiring.png)
 
 ### Voeding aansluiten
