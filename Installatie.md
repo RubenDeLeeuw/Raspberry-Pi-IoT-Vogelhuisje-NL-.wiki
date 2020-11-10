@@ -16,6 +16,8 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `sudo apt-get upgrade`
 
+**Vervolgens gaan we apache2 downloaden en enkele php bestanden door de volgende commando's :
+
 
 ### Wifi netwerk
 
