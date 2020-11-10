@@ -6,17 +6,13 @@ Om video's te kunnen maken van de vogels in het nestkastje hebben we een python 
 
 Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bieden. iedereen kan zijn eigen ownCloud-server opzetten, en verschillende computers ermee verbinden via de clientapplicaties. OwnCloud is ideaal voor dit project omdat we geen internetverbinding hebben bij ons vogelhuisje kunnen we via OwnCloud nog toch nog altijd onze video's bekijken die onze Raspberry Pi NoIR Camere V2 heeft gemaakt.
 
-
-
 ![1200px-OwnCloud2-Logo svg](https://user-images.githubusercontent.com/61274077/98693666-dca45a80-2370-11eb-840b-c0fc4e0c608c.png)
-
 
 **Voor we beginnen met de OwnCloud te installeren gaan we eerst een update en upgrade uitvoeren op de Raspberry Pi 4. Dit kunnen we doen met het volgende commando :**
 
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
-
 
 **Vervolgens gaan we apache2 downloaden en enkele php bestanden door de volgende commando's in te voeren :**
 
@@ -26,13 +22,11 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `sudo apt-get install php7.3-fpm php7.3-gd php7.3-curl php7.3-mysql mysql-server -y`
 
-`sudo service apache2 restart`\
-
+`sudo service apache2 restart`
 
 **Surf nu naar je Raspberry Pi's IP adres ( dit kan je vinden met het commando ipconfig `eth0` ) in de zoekbalk van je internetbrowser en je zult dit als resultaat krijgen :**
 
 ![Screen-Shot-2016-09-02-at-23 48 23](https://user-images.githubusercontent.com/61274077/98696440-188cef00-2374-11eb-8b7b-2624df4f92ee.png)
-
 
 ### Wifi netwerk
 
