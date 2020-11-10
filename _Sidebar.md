@@ -9,7 +9,7 @@
   * [Raspberry Pi NoIR Camera V2](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Opbouw#Raspberry-Pi-NoIR-Camera-V2-aansluiten)
   * [PIR motion sensor HC-SR501](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Opbouw#PIR-motion-sensor-HC-SR501-aansluiten)
   * [Voeding](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Opbouw#Voeding-aansluiten)
-* Installatie
+* [Installatie](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie)
   * Python programma
   * File sharing
   * Wifi netwerk
