@@ -4,7 +4,7 @@ De Raspberry Pi is een singleboardcomputer. Hij maakt gebruik van een Broadcom B
 
 ![raspi 4 screen](https://user-images.githubusercontent.com/61274077/98560477-178e8b80-22a8-11eb-8200-8a61ade8b74a.png)
 
-[Meer informatie over de prijs en specificaties van de Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home)
+[Klik hier voor meer informatie over de prijs en specificaties van de Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home)
 
 ###  Raspberry Pi NoiR Camera V2
 
@@ -12,7 +12,7 @@ Het Raspberry Pi NoIR Camera Board V2 heeft een hoge kwaliteit 8 megapixel Sony 
 
 ![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/34/E7/9CF835C4EC563534622B4D96AE7C6022.png)
 
-[Meer informatie over de prijs en specificaties van de Raspberry Pi NoiR Camera V2](https://www.kiwi-electronics.nl/raspberry-pi-noir-camera-board-v2-8mp)
+[Klik hier voor meer informatie over de prijs en specificaties van de Raspberry Pi NoiR Camera V2](https://www.kiwi-electronics.nl/raspberry-pi-noir-camera-board-v2-8mp)
 
 ### De PIR motion sensor HC-SR501
 
@@ -20,7 +20,7 @@ De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging
 
 ![](https://www.elektor.nl/media/catalog/product/cache/1404d1bfd8e1ad71cc6f16950ff5c805/a/x/axirissensorc-web.jpg)
 
-[Meer informatie over de prijs en specificaties van de De PIR motion sensor HC-SR501 ](https://www.hobbyelectronica.nl/product/hc-sr501-pir-bewegingssensor-infrarood/)
+[Klik hier voor meer informatie over de prijs en specificaties van de De PIR motion sensor HC-SR501 ](https://www.hobbyelectronica.nl/product/hc-sr501-pir-bewegingssensor-infrarood/)
 
 ###  PiJuice Hat 12.000 mAh batterij
 
@@ -28,7 +28,7 @@ De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging
 
 ![](https://www.kiwi-electronics.nl/image/cache/cache/4001-5000/4242/main/56c2-KW-2455-1-0-2-1000x667.jpg)
 
-[Meer informatie over de prijs en specificaties van de PiJuice Hat 12.000 mAh batterij](https://www.kiwi-electronics.nl/kw-2455)
+[Klik hier voor meer informatie over de prijs en specificaties van de PiJuice Hat 12.000 mAh batterij](https://www.kiwi-electronics.nl/kw-2455)
 
 ###  PiJuice Solar Panel 40 Watt
 
@@ -36,4 +36,4 @@ Het PiJuice 40 Watt zonnepaneel is de ideale manier om je PiJuice HAT en Raspber
 
 ![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
 
-[Meer informatie over de prijs en specificaties van de PiJuice Solar Panel 40 Watt ](https://www.kiwi-electronics.nl/KW-2451)
+[Klik hier voor meer informatie over de prijs en specificaties van de PiJuice Solar Panel 40 Watt ](https://www.kiwi-electronics.nl/KW-2451)
