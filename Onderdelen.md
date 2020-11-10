@@ -22,7 +22,7 @@ De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging
 
 [Klik hier voor meer informatie over de prijs en specificaties van de De PIR motion sensor HC-SR501 ](https://www.hobbyelectronica.nl/product/hc-sr501-pir-bewegingssensor-infrarood/)
 
-###  PiJuice Hat 12.000 mAh batterij
+###  PiJuice Hat 12000 mAh batterij
 
 12.000 mAh Lithium Ion batterij die gebruikt kan worden met de PiJuice HAT module. Perfect voor projecten met afstand waar je zeker wilt zijn dat de Raspberry pi aan blijft.
 
