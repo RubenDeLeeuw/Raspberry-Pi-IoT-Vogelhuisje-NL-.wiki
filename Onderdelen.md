@@ -33,3 +33,5 @@ De PIR motion sensor HC-SR501 detecteert beweging in een ruimte. Als de beweging
 Het PiJuice 40 Watt zonnepaneel is de ideale manier om je PiJuice HAT en Raspberry Pi op te laden met zonneenergie. Met de gecombineerde technologie van zonnepanelen en PiAnywhere kan je je Pi echt overal mee naartoe nemen en is dus ideaal voor dit project.
 
 ![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
+
+[Ik wil het kopen !](https://www.kiwi-electronics.nl/KW-2451)
