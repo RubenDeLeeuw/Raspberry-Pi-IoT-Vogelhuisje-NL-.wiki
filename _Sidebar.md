@@ -9,7 +9,6 @@
   * Raspberrt Pi NoIR Camera V2
   * PIR motion sensor HC-SR501
   * Voeding
-  * Schema
 * Installatie
   * Python programma
   * File sharing
