@@ -10,6 +10,10 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ![1200px-OwnCloud2-Logo svg](https://user-images.githubusercontent.com/61274077/98693666-dca45a80-2370-11eb-840b-c0fc4e0c608c.png)
 
+Voor we beginnen met de OwnCloud te installeren gaan we eerst een update en upgrade uitvoeren op de Raspberry Pi 4. Dit kunnen we doen met het volgende commando : 
+
+sudo apt-get update
+sudo apt-get upgrade
 
 
 ### Wifi netwerk
