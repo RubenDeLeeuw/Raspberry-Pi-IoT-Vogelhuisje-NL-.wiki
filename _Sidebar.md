@@ -10,7 +10,7 @@
   * [PIR motion sensor HC-SR501](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Opbouw#PIR-motion-sensor-HC-SR501-aansluiten)
   * [Voeding](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Opbouw#Voeding-aansluiten)
 * [Installatie](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie)
-  * Python programma
-  * File sharing
-  * Wifi netwerk
-  * Script
+  * [Python programma](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Python-programma)
+  * [File sharing](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#File-sharing)
+  * [Wifi netwerk](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Wifi-netwerk)
+  * [Script](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Script)
