@@ -1,5 +1,5 @@
-### Raspberry Pi NoIR Camera V2
+### Raspberry Pi NoIR Camera V2 aansluiten
+ 
+### PIR motion sensor HC-SR501 aansluiten
 
-### PIR motion sensor HC-SR501
-
-### Voeding
+### Voeding aansluiten
