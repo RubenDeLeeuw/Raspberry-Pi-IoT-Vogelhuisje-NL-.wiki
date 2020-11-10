@@ -28,6 +28,14 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ![Screen-Shot-2016-09-02-at-23 48 23](https://user-images.githubusercontent.com/61274077/98696440-188cef00-2374-11eb-8b7b-2624df4f92ee.png)
 
+**Dit betekent dat je succesvol een web server op je Raspberry Pi 4 hebt geïnstalleerd.**
+
+**Nu gaan we veranderen van directory en de ´ibdex.htm´ file verwijderen. Dit kunnen we doen met de volgende 2 commando's :**
+
+`cd /var/www/html`
+
+`sudo rm index.html`
+
 ### Wifi netwerk
 
 We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk hebben. Hierdoor kunnen we via onze computer verbinden met onze pi en toegang krijgen tot de OwnCloud. Vanaf we op de OwnCloud zitten kunnen we onze video's downloaden en bekijken.
