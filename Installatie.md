@@ -26,7 +26,7 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `sudo apt-get install php7.3-fpm php7.3-gd php7.3-curl php7.3-mysql mysql-server -y`
 
-`sudo service apache2 restart`
+`sudo service apache2 restart`\
 
 
 **Surf nu naar je Raspberry Pi's IP adres ( dit kan je vinden met het commando ipconfig `eth0` ) in de zoekbalk van je internetbrowser en je zult dit als resultaat krijgen :**
