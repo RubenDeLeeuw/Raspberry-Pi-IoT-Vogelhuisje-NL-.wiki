@@ -52,6 +52,14 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 **surf nu opnieuw naar je Raspberry Pi zijn IP adres en dan krijg je het volgende scherm te zien :**
 
+![](https://i0.wp.com/learn.pi-supply.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-03-at-17.31.10.png?w=858&ssl=1)
+
+**klik op de link om naar de setup wizard te gaan**
+
+![](https://i2.wp.com/learn.pi-supply.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-03-at-17.29.03.png?w=1000&ssl=1)
+
+** Voer alle stappen uit totdat je dit scherm bereikt**
+
 ![](https://www.howtoforge.com/images/owncloud_debian_jessie/big/owncloud_install.png)
 
 ### Wifi netwerk
