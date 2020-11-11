@@ -70,7 +70,7 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `mysql -u root -p`
 
-`CREATE USER **'newuser'**@'localhost' IDENTIFIED BY **'password'**;` 
+`CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';` 
 
 ### Wifi netwerk
 
