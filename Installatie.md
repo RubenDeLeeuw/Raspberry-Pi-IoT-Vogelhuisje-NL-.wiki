@@ -123,7 +123,7 @@ We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk heb
 
 `sudo nano /etc/dhcpcd.conf`
 
-0000000000000000000000000000000000000000000000
+![dhcpcd conf](https://user-images.githubusercontent.com/61274077/98863488-bd88f400-2468-11eb-87c9-772ffa93c43a.png)
 
 **We moeten ook nog een stukje code toevoegen in de file 'routed-ap.conf'**
 
