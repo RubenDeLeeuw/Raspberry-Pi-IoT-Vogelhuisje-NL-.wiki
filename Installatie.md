@@ -105,4 +105,16 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk hebben. Hierdoor kunnen we via onze computer verbinden met onze pi en toegang krijgen tot de OwnCloud. Vanaf we op de OwnCloud zitten kunnen we onze video's downloaden en bekijken.
 
+**We beginnen met een aantal dingen te downloaden**
+
+`sudo apt install hostapd`
+
+`sudo systemctl unmask hostapd`
+
+`sudo systemctl enable hostapd`
+
+`sudo apt install dnsmasq
+
+`sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+
 ### Script
