@@ -64,7 +64,7 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 **Nu gaan we de MariaDB software downloaden met het volgende commande :**
 
-``sudo apt install mariadb-server`
+`sudo apt install mariadb-server`
 
 **Vervolgens gaan we een MySQL user aanmaken met de volgende commando's :**
 
