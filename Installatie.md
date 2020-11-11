@@ -86,18 +86,17 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 **Ga terug naar je webbrowser en login met de gegevens die je net gebruikt hebt om de MySQL database en user aan te maken en je komt op dit scherm terecht**
 
-![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG?raw=true)
+![foto 1](https://user-images.githubusercontent.com/61274077/98818706-34ec6280-242c-11eb-9a02-1cc683a84c29.png)
 
 **Het laatste wat we nu nog moeten doen is de map koppelen aan onze OwnCloud waarin onze video's in terechtkomen. Dit doen we door eerst een lijn code aan de map 'config.php' toe te voegen**
 
 `sudo nano /var/www/htm/owncloud/config/config.php`
 
-![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG?raw=true)
+![foto 3](https://user-images.githubusercontent.com/61274077/98818932-85fc5680-242c-11eb-8ca8-ff417aa9c049.png)
 
 **Vervolgens gaan we naar terug de OwnCloud en gaan we naar oplsaglimiet en maken we daar een externe opslag aan**
 
-![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Map%20lokaal%20toevoegen%20owncloud.PNG?raw=true)
-
+![foto 2](https://user-images.githubusercontent.com/61274077/98818781-4df51380-242c-11eb-9331-7a3b69a9524c.png)
 
 
 ### Wifi netwerk
