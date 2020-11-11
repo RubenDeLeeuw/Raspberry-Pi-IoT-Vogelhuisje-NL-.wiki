@@ -36,6 +36,24 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `sudo rm index.html`
 
+**Vervolgens maken we een nieuwe map aan in onze owncloud directory genaamd "data" en geven we hem rechten**
+
+`cd /var/www/html/owncloud`
+
+`sudo mkdir data`
+
+`sudo chown -R www-data:www-data /var/www/`
+
+**Nu gaan we de OwnCloud zip bestanden downloaden en unzippen**
+
+`sudo wget https://download.owncloud.org/community/owncloud-complete-20200731.zip`
+
+`sudo unzip owncloud-complete-20200731.zip`
+
+**surf nu opnieuw naar je Raspberry Pi zijn IP adres en dan krijg je het volgende scherm te zien :**
+
+![](https://www.howtoforge.com/images/owncloud_debian_jessie/big/owncloud_install.png)
+
 ### Wifi netwerk
 
 We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk hebben. Hierdoor kunnen we via onze computer verbinden met onze pi en toegang krijgen tot de OwnCloud. Vanaf we op de OwnCloud zitten kunnen we onze video's downloaden en bekijken.
