@@ -58,9 +58,19 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ![](https://i2.wp.com/learn.pi-supply.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-03-at-17.29.03.png?w=1000&ssl=1)
 
-** Voer alle stappen uit totdat je dit scherm bereikt**
+**Voer alle stappen uit totdat je dit scherm bereikt**
 
 ![](https://www.howtoforge.com/images/owncloud_debian_jessie/big/owncloud_install.png)
+
+**Nu gaan we de MariaDB software downloaden met het volgende commande :**
+
+``sudo apt install mariadb-server`
+
+**Vervolgens gaan we een MySQL user aanmaken met de volgende commando's :**
+
+`mysql -u root -p`
+
+`CREATE USER **'newuser'**@'localhost' IDENTIFIED BY **'password'**;` 
 
 ### Wifi netwerk
 
