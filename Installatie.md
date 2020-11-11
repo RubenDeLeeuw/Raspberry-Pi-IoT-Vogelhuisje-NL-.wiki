@@ -88,6 +88,18 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG?raw=true)
 
+**Het laatste wat we nu nog moeten doen is de map koppelen aan onze OwnCloud waarin onze video's in terechtkomen. Dit doen we door eerst een lijn code aan de map 'config.php' toe te voegen**
+
+`sudo nano /var/www/htm/owncloud/config/config.php`
+
+![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG?raw=true)
+
+**Vervolgens gaan we naar terug de OwnCloud en gaan we naar oplsaglimiet en maken we daar een externe opslag aan**
+
+![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Map%20lokaal%20toevoegen%20owncloud.PNG?raw=true)
+
+
+
 ### Wifi netwerk
 
 We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk hebben. Hierdoor kunnen we via onze computer verbinden met onze pi en toegang krijgen tot de OwnCloud. Vanaf we op de OwnCloud zitten kunnen we onze video's downloaden en bekijken.
