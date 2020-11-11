@@ -147,7 +147,7 @@ We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk heb
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-000000000000000000000000000000000000
+![dnsmasq conf](https://user-images.githubusercontent.com/61274077/98842287-9cfd7180-2449-11eb-9f09-2da646be8ee6.png)
 
 **Tenslotte rebooten we de Raspberry pi en zal je nu je Raspberry pi zien als netwerk**
 
