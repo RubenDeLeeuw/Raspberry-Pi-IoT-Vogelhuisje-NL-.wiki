@@ -94,9 +94,11 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 ![foto 3](https://user-images.githubusercontent.com/61274077/98818932-85fc5680-242c-11eb-8ca8-ff417aa9c049.png)
 
-**Vervolgens gaan we naar terug de OwnCloud en gaan we naar oplsaglimiet en maken we daar een externe opslag aan**
+**Tenslotte gaan we naar terug de OwnCloud en gaan we naar oplsaglimiet en maken we daar een externe opslag aan**
 
 ![foto 2](https://user-images.githubusercontent.com/61274077/98818781-4df51380-242c-11eb-9331-7a3b69a9524c.png)
+
+**Nu heb je succesvol een externe oplsagplaats aangemaakt op Owncloud voor de video's !**
 
 
 ### Wifi netwerk
