@@ -32,7 +32,9 @@ Natuurlijk is er ook een bashscript dat alles meteen zal instaleren voor jou. Di
 
 **We zijn nu klaar met met de MySQL database aan te maken**
 
-**Ga terug naar je webbrowser en login met de gegevens die je net gebruikt hebt om de MySQL database en user aan te maken en je komt op dit scherm terecht**
+![](https://camo.githubusercontent.com/1275c81bd97f729657ab7b1a627e5a160e32b565d72e070c962448aec66c0591/68747470733a2f2f7777772e686f77746f666f7267652e636f6d2f696d616765732f6f776e636c6f75645f64656269616e5f6a65737369652f6269672f6f776e636c6f75645f696e7374616c6c2e706e67)
+
+**Ga terug naar je webbrowser naar het IP adres van je raspberry pi en login met de gegevens die je net gebruikt hebt om de MySQL database en user aan te maken en je komt op dit scherm terecht**
 
 ![foto 1](https://user-images.githubusercontent.com/61274077/98818706-34ec6280-242c-11eb-9a02-1cc683a84c29.png)
 
