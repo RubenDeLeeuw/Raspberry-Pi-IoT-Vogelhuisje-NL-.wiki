@@ -72,6 +72,22 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 `CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';` 
 
+**natuurlijk verander je 'newuser' voor je eigen gebruikersnaam en 'password' voor je eigen veilig en sterk paswoord**
+
+**De volgende stap is een nieuwe MySQL database aanmaken voor de OwnCloud en de nodige rechten eraan toekennen**
+
+`CREATE DATABASE 'database_name';`
+
+`GRANT ALL PRIVILEGES ON 'database_name'* TO 'newuser'@'localhost';`
+
+`FLUSH PRIVILEGES;`
+
+**We zijn nu klaar met met de MySQL database aan te maken**
+
+**Ga terug naar je webbrowser en login met de gegevens die je net gebruikt hebt om de MySQL database en user aan te maken en je komt op dit scherm terecht**
+
+![](https://i1.wp.com/learn.pi-supply.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-04-at-00.04.36.png?w=1000&ssl=1)
+
 ### Wifi netwerk
 
 We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk hebben. Hierdoor kunnen we via onze computer verbinden met onze pi en toegang krijgen tot de OwnCloud. Vanaf we op de OwnCloud zitten kunnen we onze video's downloaden en bekijken.
