@@ -113,8 +113,50 @@ We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk heb
 
 `sudo systemctl enable hostapd`
 
-`sudo apt install dnsmasq
+`sudo apt install dnsmasq`
 
 `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+
+**Vervolgens gaan we in het configuratiebestand 'dhcpcd.conf' een statisch IP adres toevoegen**
+
+`sudo nano /etc/dhcpcd.conf`
+
+0000000000000000000000000000000000000000000000
+
+**We moeten ook nog een stukje code toevoegen in de file 'routed-ap.conf'**
+
+`sudo nano /etc/sysctl.d/routed-ap.conf`
+
+**In de volgende stap gaan we onze firewall aanpassen**
+
+`sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE`
+
+`sudo netfilter-persistent save`
+
+**Nu gaan we het 'dnsmasq.conf' bestand van verplaatsen en aanpassen**
+
+`sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig``
+
+`sudo nano /etc/dnsmasq.conf`
+
+0000000000000000000000000000000000
+
+**Vervolgens moeten we nog een aantal dingen toevoegen in het bestand genaamd 'hostapd.conf'**
+
+`sudo rfkill unblock wlan`
+
+`sudo nano /etc/hostapd/hostapd.conf`
+
+000000000000000000000000000000000000
+
+**Tenslotte rebooten we de Raspberry pi en zal je nu je Raspberry pi zien als netwerk**
+
+`sudo systemctl reboot`
+
+`sudo reboot µ`
+
+0000000000000000000000000000000000
+
+
 
 ### Script
