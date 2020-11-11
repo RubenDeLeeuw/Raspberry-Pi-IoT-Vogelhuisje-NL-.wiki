@@ -1,4 +1,4 @@
-### Python programma
+__### Python programma
 
 Om video's te kunnen maken van de vogels in het nestkastje hebben we een python script geschreven. Dit python script zal ervoor zorgen dat wanneer de PIR motion sensor HC-SR501 een vogel detecteert de camera begint met filmen. We hebben in ons python script ervoor gezorgd dat de video's maar maximaal 5 minuten duren en achteraf op de owncloud worden opgeslagen.
 
@@ -139,7 +139,7 @@ We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk heb
 
 `sudo nano /etc/dnsmasq.conf`
 
-0000000000000000000000000000000000
+![dnsmasq conf](https://user-images.githubusercontent.com/61274077/98842054-44c66f80-2449-11eb-8fc3-e013b6404bf6.png)
 
 **Vervolgens moeten we nog een aantal dingen toevoegen in het bestand genaamd 'hostapd.conf'**
 
