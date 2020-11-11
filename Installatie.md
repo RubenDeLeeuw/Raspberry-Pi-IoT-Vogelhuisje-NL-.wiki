@@ -86,7 +86,7 @@ Het doel van ownCloud is om serveronafhankelijke online opslagruimte aan te bied
 
 **Ga terug naar je webbrowser en login met de gegevens die je net gebruikt hebt om de MySQL database en user aan te maken en je komt op dit scherm terecht**
 
-![](https://i1.wp.com/learn.pi-supply.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-04-at-00.04.36.png?w=1000&ssl=1)
+![](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG?raw=true)
 
 ### Wifi netwerk
 
