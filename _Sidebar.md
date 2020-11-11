@@ -13,4 +13,4 @@
   * [Python programma](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Python-programma)
   * [File sharing](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#File-sharing)
   * [Wifi netwerk](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Wifi-netwerk)
-  * [Script](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Script)
+  * [Script](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Script)
