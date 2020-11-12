@@ -40,7 +40,7 @@ Omdat we geen internet verbinding hebben bij ons nestkastje gaan we de raspberry
 
 Je kan dit project zelf maken door de tutorial stap voor stap te volgen. Maar je kan ook gebruik maken van een bashscript waardoor alles al meteen geinstalleerd word.
 
-[Klik hier voor het bashscript](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Installatie#Script)
+[Klik hier voor het bash script](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki/Script)
 
 
 
