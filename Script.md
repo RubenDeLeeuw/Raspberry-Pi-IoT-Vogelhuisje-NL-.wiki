@@ -51,3 +51,6 @@ Natuurlijk is er ook een bashscript dat alles meteen zal instaleren voor jou. Di
 5. alles is nu inorde. Je kan altijd nakijken of alle config bestanden correct zijn aangepast. Hieronder vind je een link met alle config bestanden en hoe ze eruit moeten zien 
 
 [Lijst config bestanden](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/tree/main/Config%20bestanden)
+
+
+[Terug naar home pagina](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki)
