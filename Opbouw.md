@@ -11,3 +11,5 @@ Op deze pagina vind je hoe je alle onderdelen moet aansluiten aan de Raspberry P
 ### Voeding aansluiten
 
 ![voeidng](https://user-images.githubusercontent.com/61274077/98863647-f7f29100-2468-11eb-9d52-a1da6a65639c.png)
+
+[Terug naar home pagina](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki)
