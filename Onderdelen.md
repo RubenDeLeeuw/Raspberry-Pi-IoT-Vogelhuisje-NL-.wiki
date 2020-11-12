@@ -37,3 +37,6 @@ Het PiJuice 40 Watt zonnepaneel is de ideale manier om je PiJuice HAT en Raspber
 ![](https://opencircuit.nl/resources/content/7J9CBYD9LDX6KNNAN8AV/crop/900-600/PiJuice-Solar-Panel-40-Watt.jpg)
 
 [Klik hier voor meer informatie over de prijs en specificaties van de PiJuice Solar Panel 40 Watt ](https://www.kiwi-electronics.nl/KW-2451)
+
+
+[Terug naar home pagina](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki)
