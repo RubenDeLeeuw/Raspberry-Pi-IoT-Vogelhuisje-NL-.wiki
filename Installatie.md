@@ -160,6 +160,8 @@ We gaan onze Raspberry Pi 4 omvormen tot gateway zodat we een lokaal netwerk heb
 ![netwerk](https://user-images.githubusercontent.com/61274077/98863412-99c5ae00-2468-11eb-9305-f8164cfdf71a.png)
 
 
+[Terug naar home pagina](https://github.com/RubenDeLeeuw/Raspberry-Pi-IoT-Vogelhuisje-NL-/wiki)
+
 
 
 
